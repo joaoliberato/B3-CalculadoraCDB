@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="src/BackEnd/CalculadoraCDB.Api/CalculadoraCDB.Api.csproj" />
+  <Project Path="src/BackEnd/CalculadoraCDB.Application/CalculadoraCDB.Application.csproj" />
+  <Project Path="src/BackEnd/CalculadoraCDB.Domain/CalculadoraCDB.Domain.csproj" />
+  <Project Path="src/BackEnd/CalculadoraCDB.Tests/CalculadoraCDB.Tests.csproj" />
+  <Project Path="src/FrontEnd/CalculadoraCDB.Angular.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

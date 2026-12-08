@@ -1,0 +1,40 @@
+<main class="container">
+  <header class="cabecalho">
+    <div class="marca">FINAN&Ccedil;AS <span>&bull;</span> PLANEJAMENTO</div>
+    <p>Simule seu investimento em CDB e veja quanto pode receber no vencimento.</p>
+  </header>
+
+  <div class="conteudo">
+    <section class="painel formulario-painel">
+      <div class="titulo-painel">
+        <span class="icone-painel" aria-hidden="true">&#8599;</span>
+        <div>
+          <h2>Simulador de CDB</h2>
+          <p>Preencha os dados da sua aplica&ccedil;&atilde;o</p>
+        </div>
+      </div>
+
+      <app-formulario-investimento (calcular)="calcular($event)" />
+
+      @if (carregando()) {
+        <output class="aviso carregando">Calculando seu investimento...</output>
+      }
+
+      @if (mensagemErro()) {
+        <p class="aviso erro" role="alert">{{ mensagemErro() }}</p>
+      }
+    </section>
+
+    <section class="painel resultado-painel" aria-live="polite">
+      @if (resultado(); as resultadoAtual) {
+        <app-resultado-investimento [resultado]="resultadoAtual" />
+      } @else {
+        <div class="resultado-vazio">
+          <span class="grafico-vazio" aria-hidden="true">&#8599;</span>
+          <h2>Seu resultado aparece aqui</h2>
+          <p>Informe o valor e o prazo para descobrir o potencial da sua aplica&ccedil;&atilde;o.</p>
+        </div>
+      }
+    </section>
+  </div>
+</main>

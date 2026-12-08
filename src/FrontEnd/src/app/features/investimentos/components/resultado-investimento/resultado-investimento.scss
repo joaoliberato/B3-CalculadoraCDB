@@ -1,0 +1,9 @@
+.resultado { width: 100%; }
+.resultado .sobretitulo { margin: 0 0 8px; color: #438579; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.resultado h2 { margin: 0 0 24px; color: #1d3540; font-size: 1.32rem; letter-spacing: -.035em; }
+.item { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 15px 0; border-bottom: 1px solid #edf1f2; }
+.item span { color: #718188; font-size: .9rem; }
+.item strong { color: #2a414a; font-size: .98rem; font-variant-numeric: tabular-nums; text-align: right; }
+.destaque { margin-top: 12px; padding: 19px 17px; border: 0; border-radius: 13px; background: #eaf4f1; }
+.destaque span { color: #326c62; font-weight: 700; }
+.destaque strong { color: #216d63; font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 800; }

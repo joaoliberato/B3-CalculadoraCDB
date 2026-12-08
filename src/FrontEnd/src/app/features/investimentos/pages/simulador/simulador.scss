@@ -1,0 +1,58 @@
+ .container {
+  width: min(1080px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 68px 0 80px;
+}
+
+.cabecalho {
+  max-width: 690px;
+  margin: 0 0 34px;
+
+  .marca {
+    margin-bottom: 16px;
+    color: #438579;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+
+    span { padding: 0 5px; color: #a9c8c2; }
+  }
+
+  h1 {
+    margin: 0;
+    color: #142d3a;
+    font-family: 'Manrope', 'Segoe UI', sans-serif;
+    font-size: clamp(2.15rem, 5vw, 3.6rem);
+    font-weight: 700;
+    letter-spacing: -0.055em;
+    line-height: 1.12;
+
+    span { color: #3f887d; }
+  }
+
+  > p { max-width: 530px; margin: 16px 0 0; color: #687b83; font-size: 1.05rem; line-height: 1.65; }
+}
+
+.conteudo { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); align-items: stretch; gap: 22px; }
+.painel { min-width: 0; padding: 30px; border: 1px solid #e3ebed; border-radius: 20px; background: rgba(255,255,255,.92); box-shadow: 0 14px 40px rgba(22,50,62,.055); }
+.formulario-painel { align-self: start; }
+.titulo-painel { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+.titulo-painel h2 { margin: 0; color: #1d3540; font-size: 1.15rem; font-weight: 700; letter-spacing: -.02em; }
+.titulo-painel p { margin: 5px 0 0; color: #7b8b91; font-size: .88rem; }
+.icone-painel, .grafico-vazio { display: grid; flex: 0 0 auto; width: 44px; height: 44px; place-items: center; border-radius: 14px; background: #e8f3f0; color: #408578; font-size: 1.45rem; font-weight: 600; }
+.resultado-painel { display: flex; min-height: 310px; align-items: center; }
+.resultado-vazio { max-width: 330px; margin: auto; text-align: center; }
+.resultado-vazio .grafico-vazio { width: 58px; height: 58px; margin: 0 auto 18px; border-radius: 18px; font-size: 1.8rem; }
+.resultado-vazio h2 { margin: 0; color: #28424d; font-size: 1.12rem; letter-spacing: -.02em; }
+.resultado-vazio p { margin: 9px 0 0; color: #819096; font-size: .92rem; line-height: 1.55; }
+.aviso { margin: 18px 0 0; padding: 12px 14px; border-radius: 10px; font-size: .9rem; }
+.carregando { background: #eef5f4; color: #39776f; }
+.erro { background: #fff0ef; color: #a83b36; }
+
+@media (max-width: 760px) {
+  .container { width: min(100% - 28px, 540px); padding: 42px 0 52px; }
+  .cabecalho { margin-bottom: 24px; }
+  .conteudo { grid-template-columns: 1fr; gap: 16px; }
+  .painel { padding: 23px; border-radius: 17px; }
+  .resultado-painel { min-height: 255px; }
+}

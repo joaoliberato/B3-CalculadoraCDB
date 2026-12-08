@@ -1,0 +1,24 @@
+<section class="resultado">
+  <p class="sobretitulo">Sua proje&ccedil;&atilde;o</p>
+  <h2>Resumo do investimento</h2>
+
+  <div class="item">
+    <span>Valor inicial</span>
+    <strong>{{ resultado.valorInicial | currency:'BRL' }}</strong>
+  </div>
+
+  <div class="item">
+    <span>Valor bruto</span>
+    <strong>{{ resultado.totalBruto | currency:'BRL' }}</strong>
+  </div>
+
+  <div class="item">
+    <span>Imposto de renda</span>
+    <strong>{{ resultado.imposto | currency:'BRL' }}</strong>
+  </div>
+
+  <div class="item destaque">
+    <span>Valor l&iacute;quido</span>
+    <strong>{{ resultado.totalLiquido | currency:'BRL' }}</strong>
+  </div>
+</section>

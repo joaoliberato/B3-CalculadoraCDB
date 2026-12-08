@@ -1,0 +1,37 @@
+<form class="formulario" [formGroup]="formulario" (ngSubmit)="enviar()">
+  <div class="campo">
+    <label for="valorInicial">Quanto voc&ecirc; vai investir?</label>
+    <input
+      id="valorInicial"
+      type="number"
+      formControlName="valorInicial"
+      placeholder="Ex.: 10000.00"
+      min="0.01"
+      step="0.01"
+      aria-describedby="ajudaValor"
+    />
+    <small id="ajudaValor" class="ajuda">Valor em reais</small>
+    @if (formulario.controls.valorInicial.touched && formulario.controls.valorInicial.invalid) {
+      <small class="erro">Informe um valor maior que zero.</small>
+    }
+  </div>
+
+  <div class="campo">
+    <label for="quantidadeMeses">Por quanto tempo?</label>
+    <input
+      id="quantidadeMeses"
+      type="number"
+      formControlName="quantidadeMeses"
+      placeholder="Ex.: 12"
+      min="2"
+      step="1"
+      aria-describedby="ajudaPrazo"
+    />
+    <small id="ajudaPrazo" class="ajuda">Prazo em meses</small>
+    @if (formulario.controls.quantidadeMeses.touched && formulario.controls.quantidadeMeses.invalid) {
+      <small class="erro">Informe um prazo inteiro maior que um m&ecirc;s.</small>
+    }
+  </div>
+
+  <button type="submit">Calcular simula&ccedil;&atilde;o</button>
+</form>
